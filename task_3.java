@@ -1,4 +1,4 @@
-@RunWith(Parameterized.class) // Aннотация для параметризованных тестов
+@RunWith(Parameterized.class) // Aннотация для параметризованных тестов 2
 public class CheckIsAdultTest {
 	
   private final int age;
